@@ -2,26 +2,27 @@
 
 ## My Name
 
-Write your name.
+Vasudev Samaji 
 
 ## What I Learned in Foundation Month
 
-Write at least three things you learned.
+pseudocode
+
 
 ## Why I Selected Python
 
-Write your reason in your own words.
+because python is biggner friendly
 
 ## My Career Goal
 
-Write the role you want to achieve.
+to become developer
 
 ## What I Understood Today
 
-Complete these sentences:
+how to push the code in git hub
 
-Programming means:
+Programming means:Programming means giving instructions to a computer to perform a particular task.
 
-Python is:
+Python is:it is a programning language
 
-In this track, I will learn:
+In this track, I will learn:complete coding of python
